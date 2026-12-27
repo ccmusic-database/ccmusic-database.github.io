@@ -1,4 +1,5 @@
 # Music-Data-Sharing-Platform-for-Computational-Musicology-Research
+[![github](https://img.shields.io/badge/GitHub-ccmusic-34495e.svg)](https://ccmusic-database.github.io/en)
 [![license](https://img.shields.io/badge/license-CC--BY--NC--ND-74c853.svg)](./LICENSE)
 [![Netlify Status](https://api.netlify.com/api/v1/badges/af752735-8fd7-4b18-8b01-ecfa9d5f3787/deploy-status)](https://ccmusic-database.netlify.app)
 
